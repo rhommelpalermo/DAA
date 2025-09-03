@@ -30,8 +30,8 @@
 ---
 
 ##  Get in Touch
--  **Email**: [your-email@example.com]  
--  **LinkedIn**: [Your LinkedIn URL]  
+-  **Email**: [rhommelpalermo49@gmail.com]  
+-  **LinkedIn**: 
 -  **GitHub**: [github.com/rhommelpalermo](https://github.com/rhommelpalermo)
 
 ---
